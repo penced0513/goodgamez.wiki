@@ -26,7 +26,7 @@
 * Logged in users can select a value to rate a game
 * All users can see all reviews left on a game
 * (friend reviews show up separately than normal reviews)
-<!--- most recent then highest rated then select between options->
+
 
 ## 6 Played Status
 * Logged in users can select a game as want to play / currently playing / played
