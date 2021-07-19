@@ -1,3 +1,7 @@
 # Welcome to the GoodGamez wiki!
+this example will be based off of [Goodreads](https://www.goodreads.com/)
 
-## 
+GoodGamez, a Goodreads clone, is a social cataloging website that allows users to publicly share their games alongside reviews and games they wish to play.
+
+## Feature List
+List of features needed for the minimum viable product, MVP
