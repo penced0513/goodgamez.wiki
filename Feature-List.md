@@ -16,6 +16,7 @@
 * All users can see a list of games in the database
 
 ## 4. Gameshelvez
+* When a user is created, the 4 (All, Played, Currently playing, and Want to play) shelves get created. 
 * Logged in users can create their own shelvez 
 * Logged in users can edit/delete gamez on their shelvez
 * Logged in users can make shelvez public / (friends only) / private 
