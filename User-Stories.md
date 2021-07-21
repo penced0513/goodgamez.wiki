@@ -39,5 +39,14 @@
 
 # GoodGamez
 
+## View Gamez
+* Add to shelf
+
 ## Create Shelf
-* As a logged in user, I want to be able to make a new gameshelf
+* As a logged in user, I want to be able to make a new gameshelf.
+  * When I'm on the `users/:userId/shelvez`:
+    * I can add my own game shelvez.
+      * So that I can organize my games.
+
+## View Shelf
+* update/delete 
