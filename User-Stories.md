@@ -61,7 +61,7 @@
       * So that I can organize my games.
 
 
-## Update and delete shelves
+## Update and Delete shelvez
 
 * As a logged in user, 
   * I want to be able to
