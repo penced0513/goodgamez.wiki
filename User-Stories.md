@@ -40,18 +40,20 @@
 # GoodGamez
 
 ## View Gamez
-* As a logged in user, 
+* As a user, 
   * I want to be able to browse gamez
       * When I click on a game I can see
            * Average review score and list of reviews
            * Description
            * Genre
-           * Which of my shelves the game is in if any
-           * My review 
-              * A link to Create or Update my review/score
-           * An add to shelf button
-                * So that I can add gamez to my gameshelf
-           * (Friends' review score)
+* As a logged in user,
+  * When I click on a game I can see
+      * Which of my shelves the game is in if any
+      * My review 
+           * A link to Create or Update my review/score
+      * An add to shelf button
+          * So that I can add gamez to my gameshelf
+       * (Friends' review score)
   * So I can find games to play and add to my shelvez
 
 ## Create Shelf
