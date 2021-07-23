@@ -25,7 +25,7 @@ This page displays the average review score and reviews, description, and genre 
  * `GET /games/:gameId`
  * `POST /shelves/:shelfId`
 
-## `user/:userId/shelves
+## `user/:userId/shelves`
 This page displays a list of games sorted by game shelf for a specific user, as well as a navigation bar with login/signup or logout buttons. 
  * `GET /shelves/
  * `POST /shelves/
