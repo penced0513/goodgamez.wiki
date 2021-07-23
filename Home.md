@@ -7,4 +7,7 @@ GoodGamez, a Goodreads clone, is a social cataloging website that allows users t
 List of features needed for the minimum viable product, MVP
 
 ## [User Stories and Acceptance Criteria](https://github.com/penced0513/goodgamez/wiki/User-Stories)
-list of user stories for each feature and their respective acceptance criteria
+List of user stories for each feature and their respective acceptance criteria
+
+## [Database Schema](https://github.com/penced0513/goodgamez/wiki/Database-Schema)
+Schema for the database structure
