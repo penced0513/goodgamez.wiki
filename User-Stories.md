@@ -52,6 +52,7 @@
            * An add to shelf button
                 * So that I can add gamez to my gameshelf
            * (Friends' review score)
+  * So I can find games to play and add to my shelvez
 
 ## Create Shelf
 
@@ -68,7 +69,7 @@
      * move games between shelves
      * remove a shelf from my shelves
      * rename a shelf 
-       * so that I can re-organize my games and gameshelvez.
+  * so that I can re-organize my games and gameshelvez.
 
 ## Create and Update reviewz
 * As a logged in user,
@@ -77,6 +78,8 @@
        * Create a review 
        * Update a review
        * Delete a review
+         * In case I don't want my review to be public anymore
     * When I'm on the my shelvez
        * Update a review score 
        * Click on a link that sends me to the `/review` page for a game
+  * So that I can share my thoughts on a game
