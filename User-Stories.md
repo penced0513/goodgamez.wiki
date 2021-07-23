@@ -40,13 +40,43 @@
 # GoodGamez
 
 ## View Gamez
-* Add to shelf
+* As a logged in user, 
+  * I want to be able to browse gamez
+      * When I click on a game I can see
+           * Average review score and list of reviews
+           * Description
+           * Genre
+           * Which of my shelves the game is in if any
+           * My review 
+              * A link to Create or Update my review/score
+           * An add to shelf button
+                * So that I can add gamez to my gameshelf
+           * (Friends' review score)
 
 ## Create Shelf
-* As a logged in user, I want to be able to make a new gameshelf.
-  * When I'm on the `users/:userId/shelvez`:
-    * I can add my own game shelvez.
+
+* As a logged in user, 
+  * I want to be able to make a new gameshelf
       * So that I can organize my games.
 
-## View Shelf
-* update/delete 
+
+## Update and delete shelves
+
+* As a logged in user, 
+  * I want to be able to
+     * remove games from my shelves
+     * move games between shelves
+     * remove a shelf from my shelves
+     * rename a shelf 
+       * so that I can re-organize my games and gameshelvez.
+
+## Create and Update reviewz
+* As a logged in user,
+  * I want to be able to
+    * When I'm on the game'z `/review` page I can 
+       * Create a review 
+       * Update a review
+       * Delete a review
+    * When I'm on the my shelvez
+       * Update a review score 
+       * Click on a link that sends me to the `/review` page for a game
