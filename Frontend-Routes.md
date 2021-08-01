@@ -38,3 +38,6 @@ Deletes a game from a shelf.
 
 ### `POST /shelves/move`
 Moves a game between shelves
+
+### `GET /genres/:genreId`
+View games under a specific genre
