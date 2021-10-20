@@ -25,8 +25,6 @@
 ## 6. Played Status
 * Logged in users can select a game as want to play / currently playing / played (by putting it on the respective default shelf)
 
-## 7. Production README
-
 ## 8. Bonus Features
 * When browsing games, you can select them by their genre and see a list of games under that genre
 * You can select a genre from a list of genres and see games under that specific genre
