@@ -1,6 +1,6 @@
-## Users
+## **Users**
 
-## Sign up
+### Sign up
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
     * When I'm on the `/signup` page:
         * I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
@@ -10,7 +10,7 @@
           my valid entries (except my password).
       * So that I can try again without needing to refill forms I entered valid data into.
 
-## Log in 
+### Log in 
 
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
  * When I'm on the `/login` page:
@@ -21,23 +21,23 @@
    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
       * So that I can try again without needing to refill forms I entered valid data into.
 
-## Demo User
+### Demo User
 
 * As an unregistered and unauthorized user, I would like an easy to find and clear button on any page to allow me to visit the site as a guest without signing up or logging in.
 
      * I can click on a Demo User button to log me in and allow me access as a normal user.
          * So that I can test the site's features and functionality without needing to stop and enter credentials.
 
-## Log Out 
+### Log Out 
 
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar on any page.
   * While on any page of the site:
     * I can log out of my account and be redirected to a page displaying a list of games
         * So that I can easily log out to keep my information secure.
 
-# GoodGamez
+## **Gamez**
 
-## View Gamez
+### View Gamez
 * As a user, 
   * I want to be able to browse gamez
       * When I click on a game I can see
@@ -53,14 +53,13 @@
           * So that I can add gamez to my gameshelf
   * So I can find games to play and add to my shelvez
 
-## Create Shelf
+### Create Shelf
 
 * As a logged in user, 
   * I want to be able to make a new gameshelf
       * So that I can organize my games.
 
-
-## Update and Delete shelvez
+### Update and Delete shelvez
 
 * As a logged in user, 
   * I want to be able to
@@ -70,7 +69,7 @@
      * rename a shelf 
   * so that I can re-organize my games and gameshelvez.
 
-## Create and Update reviewz
+### Create and Update reviewz
 * As a logged in user,
   * I want to be able to
     * When I'm on the game page I can 
