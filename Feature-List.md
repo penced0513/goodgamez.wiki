@@ -5,8 +5,6 @@
 * Users can't use certain features without logging in (like adding gamez to their shelvez)
 * Logged in users their home page which features their shelvez
 
-## 2. Hosting on Heroku
-
 ## 3. Gamez  <!---get/post "/games" "/games/:id"-->
 * Logged in users can add gamez to their shelvez
 * Logged in users can add a review to a game
